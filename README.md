@@ -6,7 +6,6 @@ focused on backend and AI development.
 
 ### 🔨 Building now
 - **Forgeline**: an AI software company in a box. Give it a project idea and a team of agents (Feasibility, Requirements, Risk, Architect, Test Designer, Implementer, Reviewer) decides if it's worth doing, plans it, builds it and reviews the code, with human approval gates. Runs locally on open models. *(Python, SPADE, Ollama, FastAPI, React)*
-- **DocuTrace**: RAG question answering with a JADE multi-agent pipeline *(Java, Spring Boot, Angular, Ollama)*
 - **BSc thesis** on agentic software engineering
 
 ### Selected projects
